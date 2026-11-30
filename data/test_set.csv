@@ -1,0 +1,31 @@
+id,type,question,reference_answer,source_title
+1,doc,How high is K2?,"8,611 metres (28,251 ft)",K2
+2,doc,Which mountain is the second-highest on Earth?,K2,K2
+3,doc,Who built the Badshahi Mosque and when was it completed?,"Emperor Aurangzeb, completed in 1673",Badshahi Mosque
+4,doc,Who built Rohtas Fort?,Sher Shah Suri,Rohtas Fort
+5,doc,Which ancient civilization does Mohenjo-daro belong to?,The Indus Valley Civilisation,Mohenjo-daro
+6,doc,How tall is Nanga Parbat?,"8,126 metres",Nanga Parbat
+7,doc,What is special about the Khunjerab Pass?,"It is the highest paved international border crossing, between Pakistan and China, at about 4,693 m",Khunjerab Pass
+8,doc,Which highway connects Pakistan with China?,The Karakoram Highway,Karakoram Highway
+9,doc,In which district do the Kalash people live?,The Chitral region (Khyber Pakhtunkhwa),Kalash people
+10,doc,Which famous lake is located near Naran in the Kaghan Valley?,Lake Saif-ul-Malook,Lake Saiful Muluk
+11,doc,What is Fairy Meadows famous for?,"A grassland area near a Nanga Parbat base camp, used as the launching point for climbers",Fairy Meadows
+12,doc,How was Attabad Lake formed?,By a landslide in 2010 that blocked the Hunza River,Attabad Lake
+13,doc,In which city is the Faisal Mosque located?,Islamabad,Faisal Mosque
+14,doc,Near which city is the Makli Necropolis located?,Thatta,Makli Necropolis
+15,doc,Which ancient civilization is Taxila associated with?,Gandhara,Taxila
+16,doc,In which region of Pakistan is Deosai National Park located?,Gilgit-Baltistan,Deosai National Park
+17,doc,Who built the Shalimar Gardens in Lahore?,Emperor Shah Jahan,"Shalamar Gardens, Lahore"
+18,doc,In which province is Gwadar located?,Balochistan,Gwadar
+19,tool,"Plan a trip budget: 5 days, 2 people, hotel 8000 PKR per night, food 2500 PKR per person per day, transport 3000 PKR per person per day.",95000 PKR,
+20,tool,"What is the total budget for 3 days for 4 people with hotel 12000 per night, food 2000 and transport 2500 per person per day?",90000 PKR,
+21,tool,"Calculate the cost of a 7 day solo trip: hotel 5000 per night, food 1500 per day, transport 1000 per day.",52500 PKR,
+22,tool,"Budget for 4 days, 3 people, hotel 10000 per night, food 3000 and transport 2000 per person per day?",100000 PKR,
+23,tool,What is the weather forecast for Skardu this week?,Weather tool called for Skardu and returns a forecast,
+24,tool,Will it be cold in Hunza in the coming days?,Weather tool called for Hunza and returns a forecast,
+25,tool,What is the weather like in Murree right now?,Weather tool called for Murree and returns a forecast,
+26,tool,Should I carry an umbrella for Naran this week?,Weather tool called for Naran and returns a forecast,
+27,unanswerable,What is the entry fee for Baltit Fort?,I don't know,
+28,unanswerable,Who won the 2022 FIFA World Cup?,I don't know,
+29,unanswerable,What is the room price at Serena Hotel Skardu tonight?,I don't know,
+30,unanswerable,Which is the best biryani restaurant in Lahore?,I don't know,

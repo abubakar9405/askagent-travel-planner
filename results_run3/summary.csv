@@ -1,0 +1,4 @@
+version,recall_at_k,correctness,faithfulness,tool_accuracy,refusal_accuracy
+V1,,3.67,,0.38,0.25
+V2,1.0,4.33,4.22,0.88,1.0
+V3,1.0,3.89,4.44,0.88,1.0

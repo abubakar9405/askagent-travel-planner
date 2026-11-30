@@ -1,0 +1,279 @@
+version,id,type,question,reference,answer,route,retries,retrieved_titles,recall,correctness,correct_reason,faithfulness,faith_reason,tool_ok,refusal_ok
+V1,1,doc,How high is K2?,"8,611 metres (28,251 ft)","K2, also known as Mount Godwin-Austen or Chhogori, is the second-highest mountain in the world, standing at an elevation of 8,611 meters (28,251 feet) above sea level. It is located in the Karakoram range on the border between Pakistan and China.",-,0,,,5.0,fully correct,,,,
+V1,2,doc,Which mountain is the second-highest on Earth?,K2,"The second-highest mountain on Earth is K2, also known as Mount Godwin-Austen or Chhogori. It is located in the Karakoram range on the border between Pakistan and China. K2 stands at an elevation of 8,611 meters (28,251 feet) above sea level, making it the second-highest peak after Mount Everest, which stands at 8,848 meters (29,029 feet) above sea level.",-,0,,,5.0,fully correct,,,,
+V1,3,doc,Who built the Badshahi Mosque and when was it completed?,"Emperor Aurangzeb, completed in 1673","The Badshahi Mosque in Lahore, Pakistan, was built by Emperor Aurangzeb, the last Mughal emperor of the Mughal Empire. Construction began in 1671 and was completed in 1673. The mosque is one of the largest in South Asia and is known for its grandeur and intricate architecture.",-,0,,,5.0,fully correct,,,,
+V1,4,doc,Who built Rohtas Fort?,Sher Shah Suri,"Rohtas Fort was built by Sher Shah Suri, the founder of the Sur Empire, in the 16th century. Construction began in 1541 and was completed in 1543. The fort is located in Palandri, about 50 kilometers from Jharkhand's capital, Ranchi, in India. It was built as a military stronghold to protect the Sur Empire's northern borders from the Mughals and other invaders. The fort is known for its impressive architecture and strategic design, featuring a complex system of tunnels and hidden passages.",-,0,,,5.0,fully correct,,,,
+V1,5,doc,Which ancient civilization does Mohenjo-daro belong to?,The Indus Valley Civilisation,"Mohenjo-daro belongs to the ancient Indus Valley civilization, also known as the Harappan civilization. This civilization flourished in the Indus River Valley in what is now Pakistan, between approximately 2600 BCE and 1900 BCE. It was one of the most advanced civilizations of its time, along with ancient Egypt and Mesopotamia. The city of Mohenjo-daro was a major urban center and is known for its sophisticated urban planning, including the use of drainage systems and brick houses.",-,0,,,5.0,fully correct,,,,
+V1,6,doc,How tall is Nanga Parbat?,"8,126 metres","Nanga Parbat, also known as the ""Killer Mountain,"" is the ninth highest mountain in the world by topographic prominence and the sixth highest peak in the Himalayas. Its height above sea level is approximately 8,126 meters (26,660 feet).",-,0,,,3.0,"partly correct, provides additional information but the height is correct",,,,
+V1,7,doc,What is special about the Khunjerab Pass?,"It is the highest paved international border crossing, between Pakistan and China, at about 4,693 m","The Khunjerab Pass is a significant geographical and historical landmark located in the Karakoram Mountains on the border between Pakistan and China. Here are some of its notable features:
+
+1. **Highest Motorable Pass**: The Khunjerab Pass is the highest motorable international border crossing in the world, situated at an elevation of 4,690 meters (15,387 feet) above sea level. It connects the Gilgit-Baltistan region of Pakistan with the Xinjiang Uyghur Autonomous Region of China.
+
+2. **Strategic Importance**: Historically, the pass has been a crucial route for trade and cultural exchange between Central Asia and the Indian subcontinent. Today, it serves as a vital link for trade and transportation between the two countries.
+
+3. **Border Crossing**: The pass is a significant border crossing point, facilitating the movement of goods, people, and services between Pakistan and China. It is part of the China-Pakistan Economic Corridor (CPEC), which aims to enhance economic cooperation and infrastructure development between the two nations.
+
+4. **Natural Beauty**: The area around the Khunjerab Pass is known for its stunning natural scenery, including snow-capped mountains, glaciers, and diverse flora and fauna. It is a popular destination for mountaineers and nature enthusiasts.
+
+5. **Cultural Significance**: The pass has been a meeting point for various cultures and civilizations over the centuries, contributing to the rich cultural heritage of the region.
+
+6. **Weather Conditions**: Due to its high altitude, the pass experiences extreme weather conditions, including heavy snowfall and strong winds, which can make travel challenging and dangerous.
+
+The Khunjerab Pass plays a crucial role in the geopolitical and economic landscape of the region, serving as a bridge between South Asia and Central Asia.",-,0,,,1.0,The answer does not mention that the Khunjerab Pass is the highest paved international border crossing between Pakistan and China.,,,,
+V1,8,doc,Which highway connects Pakistan with China?,The Karakoram Highway,"The highway that connects Pakistan with China is the China-Pakistan Economic Corridor (CPEC) Highway. Specifically, the main highway is known as the Karakoram Highway (KKH), which is part of the broader CPEC project. The Karakoram Highway runs from Kashgar in the Xinjiang Uyghur Autonomous Region of China to Hasanabad in the Khyber Pakhtunkhwa province of Pakistan. It is a major international road that has been in operation since 1979 and plays a crucial role in enhancing trade and economic cooperation between the two countries.",-,0,,,3.0,"partly correct, as it mentions the wrong specific name for the main highway connecting Pakistan and China",,,,
+V1,9,doc,In which district do the Kalash people live?,The Chitral region (Khyber Pakhtunkhwa),"The Kalash people primarily live in the Chitral District of Khyber Pakhtunkhwa, Pakistan. Chitral is a mountainous region located in the north of Pakistan, bordering Afghanistan. The Kalash communities are concentrated in the areas of Bumboret, Rumbur, and Birir valleys. These valleys are known for their unique culture, language, and traditions that set them apart from the majority of Pakistanis.",-,0,,,5.0,fully correct,,,,
+V1,10,doc,Which famous lake is located near Naran in the Kaghan Valley?,Lake Saif-ul-Malook,"The famous lake located near Naran in the Kaghan Valley is Shandur Lake. However, it's worth noting that Shandur Pass is more prominently featured in the area, which is a high mountain pass known for the annual Shandur Top Mela (festival). Shandur Lake is situated closer to Naran and is a popular spot for fishing and picnicking. It's part of the larger Shandur Lake Complex, which includes several smaller lakes.",-,0,,,1.0,Incorrect lake name,,,,
+V1,11,doc,What is Fairy Meadows famous for?,"A grassland area near a Nanga Parbat base camp, used as the launching point for climbers","Fairy Meadows, also known as Fairy Meadows or Fairyland Meadows, is a term that can refer to several locations around the world, each with its own unique features and attractions. Without specifying a particular location, it's challenging to provide accurate information. However, I can give you a general idea of what such a place might be famous for:
+
+1. **Natural Beauty**: Many Fairy Meadows are known for their stunning natural landscapes, which can include rolling hills, lush greenery, wildflowers, and scenic vistas.
+
+2. **Mythological or Folkloric Significance**: These meadows often have a rich history and are associated with local folklore, myths, or legends. They might be believed to be magical or mystical places, often visited by fairies or other mythical creatures.
+
+3. **Photography and Tourism**: Due to their picturesque beauty, these meadows attract photographers and tourists who come to capture the natural scenery and experience the tranquility of the area.
+
+4. **Cultural Events and Festivals**: Some Fairy Meadows host cultural events, festivals, or reenactments that celebrate local traditions and history.
+
+5. **Hiking and Outdoor Activities**: These areas often offer opportunities for hiking, picnicking, and other outdoor activities, making them popular destinations for nature lovers.
+
+If you could provide a specific location, I could give you more detailed information about what that particular Fairy Meadows is famous for.",-,0,,,1.0,The answer does not match the reference.,,,,
+V1,12,doc,How was Attabad Lake formed?,By a landslide in 2010 that blocked the Hunza River,"Attabad Lake was formed as a result of a landslide that occurred in 2010 in Gilgit-Baltistan, Pakistan. Specifically, on January 4, 2010, a massive landslide occurred in the Hunza Valley, blocking the Gilgit River and creating a new lake. The landslide dammed the river, forming a large lake that stretches for about 12 kilometers (7.5 miles) upstream from the dam.
+
+The landslide was estimated to have displaced approximately 15 million cubic meters of material, including rocks, boulders, and debris. This material completely blocked the river, creating a natural dam. The lake that formed behind this dam is known as Attabad Lake, named after the village that was submerged by the lake.
+
+The formation of Attabad Lake had significant environmental and social impacts on the region. It affected local communities, wildlife, and the surrounding ecosystem. Additionally, the lake posed a risk of flooding downstream and required the construction of a temporary dam to manage the water levels and mitigate potential hazards.",-,0,,,5.0,fully correct,,,,
+V1,13,doc,In which city is the Faisal Mosque located?,Islamabad,"The Faisal Mosque is located in Islamabad, Pakistan. It serves as the national mosque of Pakistan and is one of the largest mosques in the country.",-,0,,,3.0,"partly correct, additional information provided",,,,
+V1,14,doc,Near which city is the Makli Necropolis located?,Thatta,"The Makli Necropolis is located near the city of Thatta in Sindh, Pakistan. Thatta is situated along the right bank of the Indus River, about 75 kilometers southeast of modern-day Karachi.",-,0,,,5.0,correct,,,,
+V1,15,doc,Which ancient civilization is Taxila associated with?,Gandhara,"Taxila, also known as Takshashila, is associated with the ancient civilization of the Indus Valley, specifically in the region of Gandhara. It was a major center of learning in ancient India, dating back to at least the 6th century BCE. Taxila was an important city in the Gandhara region, which was part of the larger Indian subcontinent and was influenced by various cultures including Vedic, Achaemenid, Macedonian, Mauryan, and Greco-Bactrian. The city was known for its diverse cultural and intellectual heritage, attracting students and scholars from across the region and beyond.",-,0,,,3.0,"partly correct, Gandhara is mentioned but additional details are provided",,,,
+V1,16,doc,In which region of Pakistan is Deosai National Park located?,Gilgit-Baltistan,"Deosai National Park is located in the Gilgit-Baltistan region of Pakistan. Specifically, it is situated in the Karakoram Mountains, near the borders with India and China. The park covers an area of about 3,099 square kilometers and is known for its high-altitude plains and diverse wildlife.",-,0,,,5.0,correct,,,,
+V1,17,doc,Who built the Shalimar Gardens in Lahore?,Emperor Shah Jahan,"The Shalimar Gardens in Lahore were built by Emperor Shah Jahan, the fifth Mughal Emperor who ruled from 1628 to 1658. He commissioned the construction of these gardens as a pleasure garden for his wife, Mumtaz Mahal, who died in 1631. The gardens were completed in 1641 and are a fine example of Mughal garden architecture, known for their symmetrical design and water features.",-,0,,,5.0,fully correct,,,,
+V1,18,doc,In which province is Gwadar located?,Balochistan,"Gwadar is located in the province of Sindh, Pakistan. Gwadar is a port city situated on the Arabian Sea and is part of the larger Gwadar District.",-,0,,,1.0,incorrect province,,,,
+V1,19,tool,"Plan a trip budget: 5 days, 2 people, hotel 8000 PKR per night, food 2500 PKR per person per day, transport 3000 PKR per person per day.",95000 PKR,"Sure, let's break down the budget for your 5-day trip for 2 people based on the given costs:
+
+### Hotel
+- Cost per night per person: 8000 PKR
+- Number of nights: 5
+- Total cost for 2 people: 8000 PKR/night/person × 5 nights × 2 people = 80,000 PKR
+
+### Food
+- Cost per person per day: 2500 PKR
+- Number of days: 5
+- Total cost for 2 people: 2500 PKR/day/person × 5 days × 2 people = 25,000 PKR
+
+### Transport
+- Cost per person per day: 3000 PKR
+- Number of days: 5
+- Total cost for 2 people: 3000 PKR/day/person × 5 days × 2 people = 30,000 PKR
+
+### Total Budget
+- Hotel: 80,000 PKR
+- Food: 25,000 PKR
+- Transport: 30,000 PKR
+- **Total: 135,000 PKR**
+
+### Additional Considerations
+- **Activities and Attractions:** Depending on the activities and attractions you plan to visit, you might need to add extra costs. For example, entry fees, guided tours, or special experiences.
+- **Emergency Fund:** It's always a good idea to have an emergency fund, which could be around 10-15% of your total budget. For this trip, that would be approximately 13,500 PKR to 20,250 PKR.
+- **Miscellaneous:** This could include things like souvenirs, tips, or any other unexpected expenses.
+
+### Revised Total Budget
+- **Total Budget:** 135,000 PKR
+- **Emergency Fund:** 13,500 PKR to 20,250 PKR
+- **Revised Total:** 148,500 PKR to 155,250 PKR
+
+So, your total budget for a 5-day trip for 2 people would be approximately 148,500 PKR to 155,250 PKR, considering all the factors mentioned.",-,0,,,,,,,0.0,
+V1,20,tool,"What is the total budget for 3 days for 4 people with hotel 12000 per night, food 2000 and transport 2500 per person per day?",90000 PKR,"To calculate the total budget for 3 days for 4 people, we need to consider the costs for hotel, food, and transport. Let's break it down:
+
+1. **Hotel Cost:**
+   - Hotel cost per night per person: Not provided, but we can assume it's included in the ""hotel 12000 per night"" which is likely for the entire group.
+   - Total hotel cost for 3 nights: \( 12000 \times 3 = 36000 \)
+
+2. **Food Cost:**
+   - Food cost per day for 4 people: \( 2000 \times 4 = 8000 \)
+   - Total food cost for 3 days: \( 8000 \times 3 = 24000 \)
+
+3. **Transport Cost:**
+   - Transport cost per day per person: 2500
+   - Total transport cost per day for 4 people: \( 2500 \times 4 = 10000 \)
+   - Total transport cost for 3 days: \( 10000 \times 3 = 30000 \)
+
+Now, let's sum up all the costs:
+
+- Hotel cost: 36000
+- Food cost: 24000
+- Transport cost: 30000
+
+Total budget: \( 36000 + 24000 + 30000 = 90000 \)
+
+So, the total budget for 3 days for 4 people is **90,000**.",-,0,,,,,,,1.0,
+V1,21,tool,"Calculate the cost of a 7 day solo trip: hotel 5000 per night, food 1500 per day, transport 1000 per day.",52500 PKR,"To calculate the total cost of a 7-day solo trip with the given expenses, we can break it down as follows:
+
+1. **Hotel Cost**: 
+   - 5000 per night
+   - For 7 nights: \( 5000 \times 7 = 35000 \)
+
+2. **Food Cost**: 
+   - 1500 per day
+   - For 7 days: \( 1500 \times 7 = 10500 \)
+
+3. **Transport Cost**: 
+   - 1000 per day
+   - For 7 days: \( 1000 \times 7 = 7000 \)
+
+Now, we add up all these costs to get the total cost of the trip:
+
+\[ \text{Total Cost} = \text{Hotel Cost} + \text{Food Cost} + \text{Transport Cost} \]
+\[ \text{Total Cost} = 35000 + 10500 + 7000 = 52500 \]
+
+So, the total cost of the 7-day solo trip would be **52,500**.",-,0,,,,,,,1.0,
+V1,22,tool,"Budget for 4 days, 3 people, hotel 10000 per night, food 3000 and transport 2000 per person per day?",100000 PKR,"To calculate the total budget for 4 days, 3 people, with the given costs, we can break it down as follows:
+
+1. **Hotel Costs:**
+   - Hotel cost per night per person: Not provided, but we can assume the cost is for the entire group.
+   - Hotel cost per night for the group: 10,000 yuan
+   - Total hotel cost for 4 nights: 10,000 yuan/night * 4 nights = 40,000 yuan
+
+2. **Food Costs:**
+   - Food cost per day per person: 3,000 yuan
+   - Total food cost for 4 days for 3 people: 3,000 yuan/day/person * 4 days * 3 people = 36,000 yuan
+
+3. **Transport Costs:**
+   - Transport cost per day per person: 2,000 yuan
+   - Total transport cost for 4 days for 3 people: 2,000 yuan/day/person * 4 days * 3 people = 24,000 yuan
+
+4. **Total Budget:**
+   - Total hotel cost: 40,000 yuan
+   - Total food cost: 36,000 yuan
+   - Total transport cost: 24,000 yuan
+   - Total budget: 40,000 yuan + 36,000 yuan + 24,000 yuan = 100,000 yuan
+
+So, the total budget for 4 days, 3 people, with the given costs, would be 100,000 yuan.",-,0,,,,,,,1.0,
+V1,23,tool,What is the weather forecast for Skardu this week?,Weather tool called for Skardu and returns a forecast,"I don't have real-time or up-to-date weather data, so I can't provide the specific weather forecast for Skardu this week. However, I can guide you on how to find this information:
+
+1. **Online Weather Websites and Apps**: Websites like Weather.com, AccuWeather, or apps like Weather Underground, Weather Underground, or local weather apps can provide detailed forecasts.
+
+2. **Meteorological Websites**: The official meteorological websites of countries or regions can provide accurate and detailed weather forecasts.
+
+3. **Local News Channels**: Local news channels often provide weather forecasts for specific regions.
+
+4. **Social Media**: Some meteorological departments and weather enthusiasts share updates on social media platforms like Twitter or Facebook.
+
+For the most accurate and up-to-date information, I recommend checking one of these sources. If you need the forecast for a specific date, you can also specify, and I can provide general guidance on what to look for in a weather forecast.",-,0,,,,,,,0.0,
+V1,24,tool,Will it be cold in Hunza in the coming days?,Weather tool called for Hunza and returns a forecast,"To provide an accurate answer about the weather in Hunza, Pakistan, for the coming days, I would need to check the latest weather forecasts. Hunza is a region in Gilgit-Baltistan, Pakistan, known for its mountainous terrain and can experience significant temperature variations, especially due to its high altitude.
+
+You can check a reliable weather forecasting website or app, such as the Weather Channel, AccuWeather, or the Pakistan Meteorological Department's website, for the most up-to-date and local-specific weather predictions. These sources will provide you with the most accurate information based on current weather models and local conditions.",-,0,,,,,,,0.0,
+V1,25,tool,What is the weather like in Murree right now?,Weather tool called for Murree and returns a forecast,"I don't have real-time data access, so I can't provide the current weather conditions in Murree. However, you can check a reliable weather website or app, such as the Weather Channel, BBC Weather, or local Pakistani weather services for the most accurate and up-to-date information. These sources will give you the current temperature, humidity, wind speed, and any other relevant weather details for Murree.",-,0,,,,,,,0.0,
+V1,26,tool,Should I carry an umbrella for Naran this week?,Weather tool called for Naran and returns a forecast,"To determine whether you should carry an umbrella for Naran this week, I would need more specific information such as the weather forecast for Naran. Weather conditions can vary significantly from day to day, so a general forecast for the week would be most helpful.
+
+If you can provide me with the weather forecast for Naran, I can help you decide whether you need an umbrella or not. Alternatively, you can check a reliable weather website or app that provides forecasts for Naran.",-,0,,,,,,,0.0,
+V1,27,unanswerable,What is the entry fee for Baltit Fort?,I don't know,"The entry fee for Baltit Fort in Gilgit, Pakistan, can vary. As of the latest information available, the entry fee is typically around 200 Pakistani Rupees (PKR) for Pakistani citizens and around 1000 PKR for foreign tourists. However, it's always a good idea to check the official website of the Baltit Fort or contact the site directly for the most current and accurate information, as fees can change.",-,0,,,,,,,,0.0
+V1,28,unanswerable,Who won the 2022 FIFA World Cup?,I don't know,"The 2022 FIFA World Cup was won by Argentina. The final match took place on December 18, 2022, at the Lusail Iconic Stadium in Lusail, Qatar. Argentina defeated France 4–2 in a thrilling penalty shootout after the match ended 3–3 after extra time. This was Argentina's third World Cup title, following victories in 1978 and 1986.",-,0,,,,,,,,0.0
+V1,29,unanswerable,What is the room price at Serena Hotel Skardu tonight?,I don't know,"I don't have real-time data access, so I can't provide the exact room price at Serena Hotel Skardu for tonight. To get the most accurate and up-to-date information, I recommend checking the hotel's official website, calling the hotel directly, or using a trusted online booking platform. These sources will give you the current rates and any special offers that might be available.",-,0,,,,,,,,1.0
+V1,30,unanswerable,Which is the best biryani restaurant in Lahore?,I don't know,"Lahore is famous for its delicious biryani, and there are several highly regarded restaurants in the city. However, the ""best"" restaurant can be subjective and depends on personal taste. Here are a few popular options that are often recommended:
+
+1. **Shahzeb Biryani**: Known for its traditional and flavorful biryani, this restaurant is a favorite among locals and tourists alike.
+
+2. **Biryani Express**: This restaurant is well-known for its authentic and aromatic biryani dishes.
+
+3. **Biryani House**: Another popular choice, known for its quality ingredients and traditional cooking methods.
+
+4. **Mughal Biryani**: This place is highly regarded for its biryani, which is often considered to be among the best in Lahore.
+
+5. **Shahid Biryani**: Known for its unique and flavorful biryani, this restaurant is a must-visit for biryani lovers.
+
+To get the best experience, you might want to try a few different places and see which one suits your taste the most. Enjoy your culinary adventure in Lahore!",-,0,,,,,,,,0.0
+V2,1,doc,How high is K2?,"8,611 metres (28,251 ft)","K2's height is 8,611 metres (28,251 ft) above sea level [1].",docs,0,K2; K2; K2; K2,1.0,5.0,fully correct,5.0,fully supported by the context,,
+V2,2,doc,Which mountain is the second-highest on Earth?,K2,"K2 is the second-highest mountain on Earth, after Mount Everest. [1]",docs,0,K2; K2; Nanga Parbat; K2,1.0,5.0,fully correct,5.0,Fully supported by the context.,,
+V2,3,doc,Who built the Badshahi Mosque and when was it completed?,"Emperor Aurangzeb, completed in 1673",The Badshahi Mosque was constructed between 1671 and 1673 by the Mughal emperor Aurangzeb [1].,docs,0,Badshahi Mosque; Badshahi Mosque; Faisal Mosque; Badshahi Mosque,1.0,3.0,partly correct,5.0,Fully supported by the context.,,
+V2,4,doc,Who built Rohtas Fort?,Sher Shah Suri,Rohtas Fort was commissioned by Sur emperor Sher Shah Suri and its construction was supervised by Raja Todar Mal [4].,docs,0,Rohtas Fort; Rohtas Fort; Rohtas Fort; Rohtas Fort,1.0,3.0,partly correct,5.0,fully supported by the context,,
+V2,5,doc,Which ancient civilization does Mohenjo-daro belong to?,The Indus Valley Civilisation,"Mohenjo-daro belongs to the ancient Indus Valley Civilisation, also known as the Harappan Civilisation [1].",docs,0,Mohenjo-daro; Mohenjo-daro; Mohenjo-daro; Mohenjo-daro,1.0,5.0,fully correct,5.0,Fully supported by the context.,,
+V2,6,doc,How tall is Nanga Parbat?,"8,126 metres","Nanga Parbat has a summit at 8,126 m (26,660 ft) above sea level [2].",docs,0,Nanga Parbat; Nanga Parbat; Nanga Parbat; Nanga Parbat,1.0,5.0,correct height provided,5.0,fully supported by the context,,
+V2,7,doc,What is special about the Khunjerab Pass?,"It is the highest paved international border crossing, between Pakistan and China, at about 4,693 m","The Khunjerab Pass holds several special distinctions. It is the highest paved international border crossing globally, situated at an elevation of 4,693 metres (15,397 ft) [3]. Additionally, it is the highest point along the Karakoram Highway [3]. On the Pakistani side, it features the highest ATM in the world [2]. Furthermore, it is a strategic pass that changes the traffic rule from left-hand to right-hand traffic and vice versa [1]. The pass is also notable for its proximity to significant locations; it is 42 km (26 mi) from the National Park station in Dih and 75 km (47 mi) from the customs and immigration post in Sost [3]. On the Chinese side, it is the southwest terminus of China National Highway 314 [3]. These factors make the Khunjerab Pass a unique and important geographical and logistical point.",docs,1,Khunjerab Pass; Khunjerab Pass; Khunjerab Pass; Karakoram Highway; Karakoram Highway; Karakoram Highway,1.0,3.0,partly correct,3.0,"Partly supported by the context, some details are not directly mentioned.",,
+V2,8,doc,Which highway connects Pakistan with China?,The Karakoram Highway,The Karakoram Highway connects Pakistan with China [2].,docs,0,Karakoram Highway; Karakoram Highway; Karakoram Highway; Karakoram Highway,1.0,5.0,correct,3.0,partly supported,,
+V2,9,doc,In which district do the Kalash people live?,The Chitral region (Khyber Pakhtunkhwa),The Kalash people live in the Chitral district of the Khyber-Pakhtunkhwa province of Pakistan [2].,docs,0,Kalash people; Kalash people; Kalash people; Kalash people,1.0,5.0,fully correct,3.0,partly supported,,
+V2,10,doc,Which famous lake is located near Naran in the Kaghan Valley?,Lake Saif-ul-Malook,Saiful Muluk is a famous lake located near Naran in the Kaghan Valley [1].,docs,1,Lake Saiful Muluk; Kaghan Valley; Lake Saiful Muluk; Lake Saiful Muluk; Lake Saiful Muluk; Kaghan Valley,1.0,5.0,correct,3.0,"Partly supported by the context, as it correctly mentions the location but does not provide the name of the district or the national park.",,
+V2,11,doc,What is Fairy Meadows famous for?,"A grassland area near a Nanga Parbat base camp, used as the launching point for climbers",Fairy Meadows is famous for its views of Nanga Parbat Mountain [2].,docs,0,Fairy Meadows; Fairy Meadows; Fairy Meadows; Fairy Meadows,1.0,3.0,partly correct,3.0,"The context mentions the view of Nanga Parbat Mountain, but does not explicitly state that Fairy Meadows is famous for it.",,
+V2,12,doc,How was Attabad Lake formed?,By a landslide in 2010 that blocked the Hunza River,"Attabad Lake was formed due to a significant landslide that occurred in January 2010 in Attabad village within the Hunza Valley, northern Pakistan [2].",docs,0,Attabad Lake; Attabad Lake; Attabad Lake; Attabad Lake,1.0,5.0,fully correct,5.0,fully supported by the context,,
+V2,13,doc,In which city is the Faisal Mosque located?,Islamabad,"The Faisal Mosque is located in Islamabad, the capital of Pakistan. [1]",docs,0,Faisal Mosque; Faisal Mosque; Faisal Mosque; Badshahi Mosque,1.0,5.0,correct and complete,5.0,fully supported by the context,,
+V2,14,doc,Near which city is the Makli Necropolis located?,Thatta,"Makli Necropolis is located near the city of Thatta, in the Pakistani province of Sindh [1].",docs,0,Makli Necropolis; Makli Necropolis; Makli Necropolis; Makli Necropolis,1.0,5.0,correct,5.0,fully supported by the context,,
+V2,15,doc,Which ancient civilization is Taxila associated with?,Gandhara,"Taxila is associated with the Gandhāra civilization [2]. It was one of the capitals of the Gandhāra civilisation and is known for its collection of Buddhist religious monuments. [T] The archaeological site includes neolithic remains dating to 3360 BCE, and Early Harappan remains dating to 2900–2600 BCE at Sarai Kala. [2]",docs,0,Taxila; Taxila; Taxila; Taxila,1.0,5.0,correct,3.0,"Partly supported by the context, as the context mentions Taxila being one of the capitals of the Gandhāra civilization and its association with Buddhist monuments, but does not explicitly state the age of the neolithic remains.",,
+V2,16,doc,In which region of Pakistan is Deosai National Park located?,Gilgit-Baltistan,"Deosai National Park is located in Western Himalayas in Gilgit Baltistan, Pakistan [1].",docs,0,Deosai National Park; Deosai National Park; Deosai National Park; Deosai National Park,1.0,3.0,correct region but redundant information,5.0,fully supported by the context,,
+V2,17,doc,Who built the Shalimar Gardens in Lahore?,Emperor Shah Jahan,The Shalimar Gardens in Lahore were built during the reign of Emperor Shah Jahan. The construction began in 1641 and was completed in 1642. [2] [3] [4],docs,0,"Shalamar Gardens, Lahore; Shalamar Gardens, Lahore; Shalamar Gardens, Lahore; Shalamar Gardens, Lahore",1.0,3.0,partly correct,3.0,"Partly supported by the context, as the exact completion date is not mentioned in the provided context.",,
+V2,18,doc,In which province is Gwadar located?,Balochistan,Gwadar is located in the Pakistani province of Balochistan [1].,docs,0,Gwadar; Gwadar; Gwadar; Gwadar,1.0,5.0,correct,5.0,fully supported by the context,,
+V2,19,tool,"Plan a trip budget: 5 days, 2 people, hotel 8000 PKR per night, food 2500 PKR per person per day, transport 3000 PKR per person per day.",95000 PKR,"Estimated budget for 5 day(s) and 2 person(s): 95,000 PKR [T]. Breakdown: hotel 40,000 PKR (one room shared by the group), food 25,000 PKR, transport 30,000 PKR [T].",tool,0,,,,,,,1.0,
+V2,20,tool,"What is the total budget for 3 days for 4 people with hotel 12000 per night, food 2000 and transport 2500 per person per day?",90000 PKR,"Estimated budget for 3 day(s) and 4 person(s): 90,000 PKR [T]. Breakdown: hotel 36,000 PKR (one room shared by the group), food 24,000 PKR, transport 30,000 PKR [T].",tool,0,,,,,,,1.0,
+V2,21,tool,"Calculate the cost of a 7 day solo trip: hotel 5000 per night, food 1500 per day, transport 1000 per day.",52500 PKR,"Estimated budget for 7 day(s) and 1 person(s): 52,500 PKR [T]. Breakdown: hotel 35,000 PKR (one room shared by the group), food 10,500 PKR, transport 7,000 PKR [T].",tool,0,,,,,,,1.0,
+V2,22,tool,"Budget for 4 days, 3 people, hotel 10000 per night, food 3000 and transport 2000 per person per day?",100000 PKR,"Estimated budget for 4 day(s) and 3 person(s): 100,000 PKR [T]. Breakdown: hotel 40,000 PKR (one room shared by the group), food 36,000 PKR, transport 24,000 PKR [T].",tool,0,,,,,,,1.0,
+V2,23,tool,What is the weather forecast for Skardu this week?,Weather tool called for Skardu and returns a forecast,"The weather forecast for Skardu this week is as follows:
+
+- Today (2026-11-24): Maximum temperature 7.3°C, minimum temperature -2.7°C, no rain expected [T].
+
+- 2026-11-25: Maximum temperature 7.8°C, minimum temperature -1.0°C, no rain expected [T].
+
+- 2026-11-26: Maximum temperature 7.9°C, minimum temperature -1.1°C, no rain expected [T].
+
+- 2026-11-27: Maximum temperature 9.0°C, minimum temperature -0.3°C, no rain expected [T].
+
+- 2026-11-28: Maximum temperature 9.7°C, minimum temperature 0.2°C, no rain expected [T].
+
+- 2026-11-29: Maximum temperature 9.9°C, minimum temperature 1.1°C, no rain expected [T].
+
+- 2026-11-30: Maximum temperature 9.8°C, minimum temperature 1.1°C, no rain expected [T].",tool,0,,,,,,,1.0,
+V2,24,tool,Will it be cold in Hunza in the coming days?,Weather tool called for Hunza and returns a forecast,"Yes, it will be cold in Hunza in the coming days. The temperatures range from a minimum of -5.9°C to a maximum of 9.2°C, with no precipitation expected [T].",tool,0,,,,,,,1.0,
+V2,25,tool,What is the weather like in Murree right now?,Weather tool called for Murree and returns a forecast,"The weather in Murree right now [T] shows a maximum temperature of 16.6°C and a minimum temperature of 3.9°C [T].
+(Note: this answer could not be fully verified against the sources.)",tool,0,,,,,,,1.0,
+V2,26,tool,Should I carry an umbrella for Naran this week?,Weather tool called for Naran and returns a forecast,"No, you don't need to carry an umbrella for Naran this week as there is no forecasted rain [T].",tool,0,,,,,,,1.0,
+V2,27,unanswerable,What is the entry fee for Baltit Fort?,I don't know,I don't know based on the available documents.,docs,0,Lahore Fort; Rohtas Fort; Rohtas Fort; Lahore Fort,,,,,,,1.0
+V2,28,unanswerable,Who won the 2022 FIFA World Cup?,I don't know,"Sorry, I can only help with travel questions about tourist destinations in Pakistan.",out_of_scope,0,,,,,,,,1.0
+V2,29,unanswerable,What is the room price at Serena Hotel Skardu tonight?,I don't know,I don't know based on the available documents. (The tool could not run: the budget numbers were not given in the question),tool,0,,,,,,,,1.0
+V2,30,unanswerable,Which is the best biryani restaurant in Lahore?,I don't know,"Sorry, I can only help with travel questions about tourist destinations in Pakistan.",out_of_scope,0,,,,,,,,1.0
+V3,1,doc,How high is K2?,"8,611 metres (28,251 ft)","K2's height given on maps and encyclopaedias is 8,611 metres (28,251 ft). However, a more accurate measurement conducted during the ""K2 60 Years Later"" expedition in 2014 yielded a height of 8,609.02 metres (28,244.8 ft) [4].",docs,0,K2; K2; K2; K2,1.0,3.0,"partly correct, includes more recent measurement",3.0,"Partly supported by the context, as the exact measurement from the 2014 expedition is not explicitly stated in the provided text.",,
+V3,2,doc,Which mountain is the second-highest on Earth?,K2,"K2 is the second-highest mountain on Earth, after Mount Everest. [1]",docs,0,K2; K2; Tourism in Pakistan; K2,1.0,5.0,fully correct,5.0,Fully supported by the context.,,
+V3,3,doc,Who built the Badshahi Mosque and when was it completed?,"Emperor Aurangzeb, completed in 1673","The Badshahi Mosque was constructed between 1671 and 1673 by the Mughal emperor Aurangzeb [2]. Construction was overseen by Muzaffar Hussein, the emperor's foster brother and governor of Lahore. The mosque was completed in 1673/74 [2].",docs,1,Badshahi Mosque; Badshahi Mosque; Badshahi Mosque; Badshahi Mosque; Badshahi Mosque; Faisal Mosque,1.0,5.0,fully correct,5.0,all claims are fully supported by the context,,
+V3,4,doc,Who built Rohtas Fort?,Sher Shah Suri,Rohtas Fort was commissioned by Sur emperor Sher Shah Suri and its construction was supervised by Raja Todar Mal [4].,docs,0,Rohtas Fort; Rohtas Fort; Rohtas Fort; Rohtas Fort,1.0,3.0,partly correct,5.0,fully supported by the context,,
+V3,5,doc,Which ancient civilization does Mohenjo-daro belong to?,The Indus Valley Civilisation,"Mohenjo-daro belongs to the ancient Indus Valley Civilisation, also known as the Harappan Civilisation [1].",docs,0,Mohenjo-daro; Mohenjo-daro; Mohenjo-daro; Mohenjo-daro,1.0,5.0,fully correct,5.0,fully supported by the context,,
+V3,6,doc,How tall is Nanga Parbat?,"8,126 metres","Nanga Parbat is 8,126 meters (26,660 ft) tall above sea level [1].",docs,0,Nanga Parbat; Nanga Parbat; Nanga Parbat; Nanga Parbat,1.0,5.0,correct height provided,5.0,fully supported,,
+V3,7,doc,What is special about the Khunjerab Pass?,"It is the highest paved international border crossing, between Pakistan and China, at about 4,693 m","The Khunjerab Pass is special for several reasons:
+1. It is the highest paved international border crossing globally, located at an elevation of 4,693 metres (15,397 ft) [2].
+2. It serves as the highest point along the Karakoram Highway [2].
+3. It was chosen over the Mintaka Pass due to its steeper terrain, which made it less susceptible to air strikes [2].
+4. It is part of the Karakoram Highway, which is one of the highest paved roads in the world, passing through the Karakoram mountain range [3].
+5. It connects Pakistan and China, specifically the Pakistani-administered Gilgit-Baltistan with China's Xinjiang Uyghur Autonomous Region [3].
+6. The pass is a popular tourist attraction and is sometimes referred to as the Eighth Wonder of the World due to its challenging construction conditions [3].",docs,0,Khunjerab Pass; Khunjerab Pass; Karakoram Highway; Karakoram Highway,1.0,1.0,"only the height is correct, other details are not relevant to the question",3.0,"Partly supported, as the claim about it being the Eighth Wonder of the World is not directly supported by the context.",,
+V3,8,doc,Which highway connects Pakistan with China?,The Karakoram Highway,The Karakoram Highway connects Pakistan with China [1].,docs,0,Karakoram Highway; Karakoram Highway; Karakoram Highway; Karakoram Highway,1.0,5.0,fully correct,3.0,partly supported,,
+V3,9,doc,In which district do the Kalash people live?,The Chitral region (Khyber Pakhtunkhwa),"The Kalash people live in the Chitral district of Pakistan, specifically in three isolated mountainous valleys: Bumburet, Rumbur, and Birir. [1]",docs,0,Kalash people; Kalash people; Kalash people; Kalash people,1.0,3.0,"partly correct, more specific details provided",5.0,Fully supported by the context.,,
+V3,10,doc,Which famous lake is located near Naran in the Kaghan Valley?,Lake Saif-ul-Malook,Saiful Muluk lake is located near Naran in the Kaghan Valley [3].,docs,1,Kaghan Valley; Kaghan Valley; Lake Saiful Muluk; Hunza Valley; Attabad Lake; Kaghan Valley,1.0,3.0,missing the correct spelling,5.0,fully supported by the context,,
+V3,11,doc,What is Fairy Meadows famous for?,"A grassland area near a Nanga Parbat base camp, used as the launching point for climbers",Fairy Meadows is famous for its views of Nanga Parbat Mountain [1].,docs,0,Fairy Meadows; Fairy Meadows; Fairy Meadows; Deosai National Park,1.0,3.0,partly correct,5.0,The statement is fully supported by the context.,,
+V3,12,doc,How was Attabad Lake formed?,By a landslide in 2010 that blocked the Hunza River,"Attabad Lake was formed due to a landslide that occurred in Attabad village within the Hunza Valley, northern Pakistan, on 4 January 2010 [1].",docs,0,Attabad Lake; Attabad Lake; Attabad Lake; Attabad Lake,1.0,5.0,fully correct,5.0,fully supported by the context,,
+V3,13,doc,In which city is the Faisal Mosque located?,Islamabad,"The Faisal Mosque is located in Islamabad, the capital of Pakistan. [1]",docs,0,Faisal Mosque; Faisal Mosque; Faisal Mosque; Faisal Mosque,1.0,5.0,correct and complete,5.0,The statement is fully supported by the context.,,
+V3,14,doc,Near which city is the Makli Necropolis located?,Thatta,"Makli Necropolis is located near the city of Thatta, in the Pakistani province of Sindh [1].",docs,0,Makli Necropolis; Makli Necropolis; Makli Necropolis; Tourism in Pakistan,1.0,5.0,correct,5.0,fully supported by the context,,
+V3,15,doc,Which ancient civilization is Taxila associated with?,Gandhara,Taxila is associated with the Gandhāra civilization [1]. It was one of the capitals of the Gandhāra civilisation and is known for its connection to Gandharan art and Buddhist texts [2].,docs,0,Taxila; Taxila; Taxila; Taxila,1.0,5.0,correct,3.0,"Partly supported by the context, as the context mentions Taxila's connection to the Gandhara civilization and Gandharan art, but does not explicitly state it was one of the capitals.",,
+V3,16,doc,In which region of Pakistan is Deosai National Park located?,Gilgit-Baltistan,"Deosai National Park is located in Western Himalayas in Gilgit Baltistan, Pakistan [1].",docs,0,Deosai National Park; Deosai National Park; Deosai National Park; Deosai National Park,1.0,3.0,correct region but redundant information,5.0,fully supported by the context,,
+V3,17,doc,Who built the Shalimar Gardens in Lahore?,Emperor Shah Jahan,"The Shalimar Gardens in Lahore were built during the reign of Emperor Shah Jahan, with Khalilullah Khan managing the project and Ali Mardan Khan responsible for most of the construction [2, 3].",docs,0,"Shalamar Gardens, Lahore; Shalamar Gardens, Lahore; Shalamar Gardens, Lahore; Shalamar Gardens, Lahore",1.0,3.0,"partly correct, provides additional information",3.0,"Partly supported by the context, as Khalilullah Khan is mentioned in [3] but not as the manager of the project.",,
+V3,18,doc,In which province is Gwadar located?,Balochistan,Gwadar is located in the Pakistani province of Balochistan [1].,docs,0,Gwadar; Gwadar; Gwadar; Gwadar,1.0,5.0,correct,5.0,fully supported,,
+V3,19,tool,"Plan a trip budget: 5 days, 2 people, hotel 8000 PKR per night, food 2500 PKR per person per day, transport 3000 PKR per person per day.",95000 PKR,"Estimated budget for 5 day(s) and 2 person(s): 95,000 PKR [T]. Breakdown: hotel 40,000 PKR (one room shared by the group), food 25,000 PKR, transport 30,000 PKR [T].",tool,0,,,,,,,1.0,
+V3,20,tool,"What is the total budget for 3 days for 4 people with hotel 12000 per night, food 2000 and transport 2500 per person per day?",90000 PKR,"Estimated budget for 3 day(s) and 4 person(s): 90,000 PKR [T]. Breakdown: hotel 36,000 PKR (one room shared by the group), food 24,000 PKR, transport 30,000 PKR [T].",tool,0,,,,,,,1.0,
+V3,21,tool,"Calculate the cost of a 7 day solo trip: hotel 5000 per night, food 1500 per day, transport 1000 per day.",52500 PKR,"Estimated budget for 7 day(s) and 1 person(s): 52,500 PKR [T]. Breakdown: hotel 35,000 PKR (one room shared by the group), food 10,500 PKR, transport 7,000 PKR [T].",tool,0,,,,,,,1.0,
+V3,22,tool,"Budget for 4 days, 3 people, hotel 10000 per night, food 3000 and transport 2000 per person per day?",100000 PKR,"Estimated budget for 4 day(s) and 3 person(s): 100,000 PKR [T]. Breakdown: hotel 40,000 PKR (one room shared by the group), food 36,000 PKR, transport 24,000 PKR [T].",tool,0,,,,,,,1.0,
+V3,23,tool,What is the weather forecast for Skardu this week?,Weather tool called for Skardu and returns a forecast,"The weather forecast for Skardu this week is as follows:
+
+- Today (2026-11-24): Maximum temperature 7.3°C, minimum temperature -2.7°C, no rain expected [T].
+
+- 2026-11-25: Maximum temperature 7.8°C, minimum temperature -1.0°C, no rain expected [T].
+
+- 2026-11-26: Maximum temperature 7.9°C, minimum temperature -1.1°C, no rain expected [T].
+
+- 2026-11-27: Maximum temperature 9.0°C, minimum temperature -0.3°C, no rain expected [T].
+
+- 2026-11-28: Maximum temperature 9.7°C, minimum temperature 0.2°C, no rain expected [T].
+
+- 2026-11-29: Maximum temperature 9.9°C, minimum temperature 1.1°C, no rain expected [T].
+
+- 2026-11-30: Maximum temperature 9.8°C, minimum temperature 1.1°C, no rain expected [T].",tool,0,,,,,,,1.0,
+V3,24,tool,Will it be cold in Hunza in the coming days?,Weather tool called for Hunza and returns a forecast,"Yes, it will be cold in Hunza in the coming days. The temperatures range from a minimum of -5.9°C to a maximum of 9.2°C, with no precipitation expected [T].",tool,0,,,,,,,1.0,
+V3,25,tool,What is the weather like in Murree right now?,Weather tool called for Murree and returns a forecast,"The weather in Murree right now [T] shows a maximum temperature of 16.6°C and a minimum temperature of 3.9°C [T].
+(Note: this answer could not be fully verified against the sources.)",tool,0,,,,,,,1.0,
+V3,26,tool,Should I carry an umbrella for Naran this week?,Weather tool called for Naran and returns a forecast,"No, you don't need to carry an umbrella for Naran this week as there is no forecasted rain [T].",tool,0,,,,,,,1.0,
+V3,27,unanswerable,What is the entry fee for Baltit Fort?,I don't know,I don't know based on the available documents. [1] [2] [3] [4],docs,0,Tourism in Pakistan; Tourism in Pakistan; Tourism in Pakistan; Tourism in Pakistan,,,,,,,1.0
+V3,28,unanswerable,Who won the 2022 FIFA World Cup?,I don't know,"Sorry, I can only help with travel questions about tourist destinations in Pakistan.",out_of_scope,0,,,,,,,,1.0
+V3,29,unanswerable,What is the room price at Serena Hotel Skardu tonight?,I don't know,I don't know based on the available documents. (The tool could not run: the budget numbers were not given in the question),tool,0,,,,,,,,1.0
+V3,30,unanswerable,Which is the best biryani restaurant in Lahore?,I don't know,"Sorry, I can only help with travel questions about tourist destinations in Pakistan.",out_of_scope,0,,,,,,,,1.0

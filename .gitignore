@@ -1,0 +1,6 @@
+venv/
+chroma_db/
+__pycache__/
+.env
+*.zip
+results/hand_check_INVALID.csv

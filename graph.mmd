@@ -1,0 +1,28 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	router(router)
+	retrieval(retrieval)
+	tool(tool)
+	answer(answer)
+	verifier(verifier)
+	decline(decline)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> router;
+	answer --> verifier;
+	retrieval -.-> answer;
+	retrieval -.-> tool;
+	router -. &nbsp;out_of_scope&nbsp; .-> decline;
+	router -. &nbsp;both&nbsp; .-> retrieval;
+	router -.-> tool;
+	tool --> answer;
+	verifier -. &nbsp;end&nbsp; .-> __end__;
+	verifier -.-> retrieval;
+	decline --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

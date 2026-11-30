@@ -1,0 +1,10 @@
+version,id,question,judge,me,judge_reason
+V3,13,In which city is the Faisal Mosque located?,5,5,correct and complete
+V2,7,What is special about the Khunjerab Pass?,3,5,partly correct
+V2,11,What is Fairy Meadows famous for?,3,5,partly correct
+V3,7,What is special about the Khunjerab Pass?,1,5,"only the height is correct, other details are not relevant to the question"
+V3,9,In which district do the Kalash people live?,3,5,"partly correct, more specific details provided"
+V3,4,Who built Rohtas Fort?,3,5,partly correct
+V3,8,Which highway connects Pakistan with China?,5,5,fully correct
+V3,5,Which ancient civilization does Mohenjo-daro belong to?,5,5,fully correct
+V3,12,How was Attabad Lake formed?,5,5,fully correct
